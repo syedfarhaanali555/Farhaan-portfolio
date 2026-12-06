@@ -27,7 +27,7 @@ jobs:
           aws-region: ap-south-1
 
       - name: Deploy Portfolio to S3
-        run: aws s3 sync . s3://YOUR_BUCKET_NAME --delete
+        run: aws s3 sync . s3://farhaan-portfolio122 --delete
             
 
       - name: Deployment Successful
